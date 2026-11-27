@@ -1,0 +1,2 @@
+# lio
+Legal Identity Ontology
