@@ -1,0 +1,45 @@
+%% Legal Idenity Ontology
+%% Version: 0.1
+%% Date: 11/27/2026
+%% Author: Claudio Machado
+%% Contact: claudiommachado@gmail.com
+
+flowchart BT
+
+IC["Independent Continuant"] -->| is a | CNT["Continuant"]
+ME["Material Entity"] -->| is a | IC
+NP["Natural Person"] -->| is a | ME
+IBE["Information Bearing Entity"] -->| is a | ME
+DOC["Document"] -->| is a | IBE
+CRD["Credential"] -->| is a | DOC
+CRC["Civil Registration Certificate"] -->| is a | CRD
+GDC["Gererically Dependent Continuant"] -->| is a | CNT
+ICE["Information Content Entity"] -->| is a | GDC
+ICE -->| is concretized through | CRD
+
+
+RL["Role"] -->| is a | RE["Realizable Entity"]
+RE -->| is a | SPC["Specifically Dependent Continuant"]
+SPC -->| is a | CNT
+PAR["Parent Role"] -->| is a | RL
+
+P["Process"] -->| is a | OC["Occurrent"]
+VE["Vital Event"] -->| is a | P["Process"]
+NP -->| participates in | VE
+RACT["Registration Act"] -->| is a | P
+MDP["Means of Proof"] -->| is a | P
+
+RA["Registration Authority"] -->| is a | ORG["Organization"]
+ORG -->| is a | ME
+ 
+
+
+%% Design
+
+classDef bfo fill:#e2e8f0,stroke:#64748b,color:#1e293b
+classDef cco fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+classDef lio fill:#ccfbf1,stroke:#0d9488,color:#134e4a
+
+class CNT, IC, ME, RL, RE, SPC, P, OC, GDC bfo
+class DOC, ORG,IBE, ICE cco
+class NP, CRD, CRC, PAR, VE, RACT, RA, MDP lio
