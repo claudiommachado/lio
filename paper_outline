@@ -1,0 +1,54 @@
+Legal Identity Ontology (LIO) - Outline
+Claudio Machado
+November 25, 2026
+
+1. Introduction
+- The growing importance of individuals identification in contemporary societies.
+- Persons, identifiers, and credentials.
+- Semantics ambiguity and institutional fragmentation in identification.
+- An ontologically grounded approach.
+
+2. The Three Dimensions of Human Identification
+
+2.1 Identification from the first-person perspective:
+- Self-awareness, self-identification and autobiographical continuity.
+- Disruptions of self-identification.
+- The independence of legal identity from cognitive self-recognition.
+
+2.2 Identification in the interpersonal perspective:
+- Social recognition and social identity.
+- Signs and representations: icons, indices and symbols.
+- Social roles and collective recognition.
+- Identification in the institutional perspective:
+
+2.3 Identification as a function of the modern state.
+- Institutionalization of identification practices.
+- The emergence of authoritative records.
+- Legal Identity as an Institutional Reality.
+
+3. Semantics Challenges in Identification Systems
+- Semantic inconsistencies across identification systems.
+-Credentials interdependence. 
+- Cross-border identification and mutual recognition of credentials
+- Emerging challenges associated with artificial intelligence and digital agents
+
+4. Why Legal Identity Ontology Is Needed
+- The limitations of conventional data models.
+- Ontological ambiguity as a barrier to semantic interoperability.
+- The limitations of sectors and systems specific identification ontologies.
+- Ground in a foundational ontology.
+- The need for a cross-domain reference ontology.
+
+5. Ontological Stack
+- BFO
+- CCO
+- IAO
+- D-Acts
+
+6. Legal Identity Ontology Modules
+
+LIO-Person: Natural persons and their relations
+LIO-Legal: Legal statuses, rights, duties, capacities, and jurisdiction
+LIO-Institutions: Institutional mandates, authoritative sources, and legal recognition
+LIO-Information: Identifiers, demographic data, attributes, documents, and records
+LIO-Credentials: Physical and digital credentials
